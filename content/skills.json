@@ -1,0 +1,1295 @@
+{
+ "areas": [
+  "Prerequisites",
+  "Space geometry",
+  "Curves and motion",
+  "Partial derivatives",
+  "Optimization",
+  "Multiple integrals",
+  "Vector fields and line integrals",
+  "Surfaces and big theorems"
+ ],
+ "lessons": [
+  {
+   "video": "01",
+   "lesson": 1,
+   "title": "13.1–13.4 Review of Vectors",
+   "merged_start": 0
+  },
+  {
+   "video": "02",
+   "lesson": 2,
+   "title": "13.5 Lines and Planes in Space",
+   "merged_start": 3240
+  },
+  {
+   "video": "03",
+   "lesson": 3,
+   "title": "13.6 Part 1: Quadric Surfaces",
+   "merged_start": 6479
+  },
+  {
+   "video": "04",
+   "lesson": 4,
+   "title": "13.6 Part 2: Quadric Surfaces",
+   "merged_start": 9718
+  },
+  {
+   "video": "05",
+   "lesson": 5,
+   "title": "14.1 Vector-Valued Functions",
+   "merged_start": 12958
+  },
+  {
+   "video": "06",
+   "lesson": 6,
+   "title": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "merged_start": 16198
+  },
+  {
+   "video": "07",
+   "lesson": 7,
+   "title": "14.3 Part 2: Motion in Space",
+   "merged_start": 19437
+  },
+  {
+   "video": "08",
+   "lesson": 8,
+   "title": "14.4 Length of Curves and 14.5 Curvature",
+   "merged_start": 22677
+  },
+  {
+   "video": "09",
+   "lesson": 9,
+   "title": "15.1 Functions of Several Variables",
+   "merged_start": 25916
+  },
+  {
+   "video": "10",
+   "lesson": 10,
+   "title": "15.2 Limits and Continuity",
+   "merged_start": 29156
+  },
+  {
+   "video": "11",
+   "lesson": 11,
+   "title": "15.3 Partial Derivatives",
+   "merged_start": 32396
+  },
+  {
+   "video": "12",
+   "lesson": 12,
+   "title": "15.4 The Chain Rule",
+   "merged_start": 35635
+  },
+  {
+   "video": "13",
+   "lesson": 13,
+   "title": "15.5 Directional Derivative and the Gradient",
+   "merged_start": 38875
+  },
+  {
+   "video": "14",
+   "lesson": 14,
+   "title": "15.6 Tangent Plane and Linear Approximation",
+   "merged_start": 42114
+  },
+  {
+   "video": "15",
+   "lesson": 15,
+   "title": "15.7 Part 1: Maximum and Minimum Problems",
+   "merged_start": 45354
+  },
+  {
+   "video": "16",
+   "lesson": 16,
+   "title": "15.7 Part 2: Maximum and Minimum Problems",
+   "merged_start": 48594
+  },
+  {
+   "video": "17",
+   "lesson": 17,
+   "title": "15.8 Lagrange Multipliers",
+   "merged_start": 51833
+  },
+  {
+   "video": "18",
+   "lesson": 18,
+   "title": "16.1 Double Integrals over Rectangular Regions",
+   "merged_start": 55072
+  },
+  {
+   "video": "19",
+   "lesson": 19,
+   "title": "16.2 Double Integrals over General Regions",
+   "merged_start": 58312
+  },
+  {
+   "video": "20",
+   "lesson": 20,
+   "title": "16.3 Double Integrals in Polar Coordinates",
+   "merged_start": 61551
+  },
+  {
+   "video": "21",
+   "lesson": 21,
+   "title": "16.4 Triple Integrals",
+   "merged_start": 64791
+  },
+  {
+   "video": "22",
+   "lesson": 22,
+   "title": "16.5 Cylindrical Coordinates",
+   "merged_start": 68031
+  },
+  {
+   "video": "23",
+   "lesson": 23,
+   "title": "16.5 Spherical Coordinates",
+   "merged_start": 71270
+  },
+  {
+   "video": "24",
+   "lesson": 24,
+   "title": "16.6 Integrals in Mass Calculations",
+   "merged_start": 74509
+  },
+  {
+   "video": "25",
+   "lesson": 25,
+   "title": "17.1 Vector Fields",
+   "merged_start": 77749
+  },
+  {
+   "video": "26",
+   "lesson": 26,
+   "title": "17.2 Part 1: Line Integrals of Functions",
+   "merged_start": 80989
+  },
+  {
+   "video": "27",
+   "lesson": 27,
+   "title": "17.2 Part 2: Line Integrals of Vector Fields",
+   "merged_start": 84228
+  },
+  {
+   "video": "28",
+   "lesson": 28,
+   "title": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "merged_start": 87468
+  },
+  {
+   "video": "29",
+   "lesson": 29,
+   "title": "17.4 Green's Theorem",
+   "merged_start": 90707
+  },
+  {
+   "video": "30",
+   "lesson": 30,
+   "title": "17.5 Curl and Divergence",
+   "merged_start": 93946
+  },
+  {
+   "video": "31",
+   "lesson": 31,
+   "title": "17.6 Part 1: Surface Integrals",
+   "merged_start": 97186
+  },
+  {
+   "video": "32",
+   "lesson": 32,
+   "title": "17.6 Part 2: Surface Integrals",
+   "merged_start": 100426
+  },
+  {
+   "video": "33",
+   "lesson": 33,
+   "title": "17.6 Part 3: Surface Integrals",
+   "merged_start": 103665
+  },
+  {
+   "video": "34",
+   "lesson": 34,
+   "title": "17.7 Part 1: Stokes' Theorem",
+   "merged_start": 106905
+  },
+  {
+   "video": "35",
+   "lesson": 35,
+   "title": "17.7 Part 2: Stokes' Theorem",
+   "merged_start": 110144
+  },
+  {
+   "video": "36",
+   "lesson": 36,
+   "title": "17.8 Part 1: Divergence Theorem",
+   "merged_start": 113384
+  },
+  {
+   "video": "37",
+   "lesson": 37,
+   "title": "17.8 Part 2: Divergence Theorem",
+   "merged_start": 116624
+  },
+  {
+   "video": "38",
+   "lesson": null,
+   "title": "Exam 1 Review",
+   "merged_start": 119863
+  },
+  {
+   "video": "39",
+   "lesson": null,
+   "title": "Exam 2 Review",
+   "merged_start": 123103
+  },
+  {
+   "video": "40",
+   "lesson": null,
+   "title": "Final Exam Review, Part 1",
+   "merged_start": 126342
+  },
+  {
+   "video": "41",
+   "lesson": null,
+   "title": "Final Exam Review, Part 2",
+   "merged_start": 129582
+  },
+  {
+   "video": "42",
+   "lesson": null,
+   "title": "Final Exam Review, Part 3",
+   "merged_start": 132821
+  }
+ ],
+ "skills": [
+  {
+   "id": "pre-algebra",
+   "lesson": 0,
+   "section": "",
+   "name": "Algebra and completing the square",
+   "area": "Prerequisites",
+   "prereqs": [],
+   "relation": "$x^2+bx=(x+\\tfrac b2)^2-\\tfrac{b^2}4$",
+   "explain": "Rewriting expressions cleanly is what lets you recognise spheres, quadrics and integrable forms.",
+   "trap": "Dropping the subtracted constant after completing the square.",
+   "official": false
+  },
+  {
+   "id": "pre-trig",
+   "lesson": 0,
+   "section": "",
+   "name": "Trig identities and exact values",
+   "area": "Prerequisites",
+   "prereqs": [],
+   "relation": "$\\sin^2t=\\tfrac{1-\\cos2t}2$",
+   "explain": "Polar, cylindrical and spherical integrals reduce to a handful of identities and exact values.",
+   "trap": "Integrating $\\sin^2 t$ as if it were $\\sin t$.",
+   "official": false
+  },
+  {
+   "id": "pre-integration",
+   "lesson": 0,
+   "section": "",
+   "name": "Single-variable integration",
+   "area": "Prerequisites",
+   "prereqs": [
+    "pre-trig"
+   ],
+   "relation": "$\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du$",
+   "explain": "Every multiple integral ends as a chain of single integrals, so substitution and parts must be automatic.",
+   "trap": "Forgetting to change the limits after a substitution.",
+   "official": false
+  },
+  {
+   "id": "parametric-2d",
+   "lesson": 2,
+   "section": "12.1",
+   "name": "Parametric equations in the plane",
+   "area": "Space geometry",
+   "prereqs": [
+    "pre-trig"
+   ],
+   "relation": "$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}$",
+   "explain": "A parameter tells you where you are on a curve and in which direction you travel.",
+   "trap": "Eliminating the parameter and losing the direction or the range.",
+   "official": true
+  },
+  {
+   "id": "vector-ops",
+   "lesson": 1,
+   "section": "13.1-13.2",
+   "name": "Vectors, length and unit vectors",
+   "area": "Space geometry",
+   "prereqs": [
+    "pre-algebra"
+   ],
+   "relation": "$\\lVert\\mathbf v\\rVert=\\sqrt{v_1^2+v_2^2+v_3^2}$",
+   "explain": "A vector is a length and a direction. Dividing by the length isolates the direction.",
+   "trap": "Using a direction vector as if it were already a unit vector.",
+   "official": true
+  },
+  {
+   "id": "spheres-space",
+   "lesson": 1,
+   "section": "13.2",
+   "name": "Points, distance and spheres in space",
+   "area": "Space geometry",
+   "prereqs": [
+    "pre-algebra"
+   ],
+   "relation": "$(x-a)^2+(y-b)^2+(z-c)^2=r^2$",
+   "explain": "Completing the square turns a quadratic equation into a centre and a radius.",
+   "trap": "Reading the centre with the wrong signs.",
+   "official": true
+  },
+  {
+   "id": "dot-product",
+   "lesson": 1,
+   "section": "13.3",
+   "name": "Dot product and angles",
+   "area": "Space geometry",
+   "prereqs": [
+    "vector-ops"
+   ],
+   "relation": "$\\mathbf u\\cdot\\mathbf v=\\lVert\\mathbf u\\rVert\\lVert\\mathbf v\\rVert\\cos\\theta$",
+   "explain": "The dot product measures how much two vectors point the same way. Its sign tells acute, right or obtuse.",
+   "trap": "Treating the result as a vector.",
+   "official": true
+  },
+  {
+   "id": "projection",
+   "lesson": 1,
+   "section": "13.3",
+   "name": "Projections, components and work",
+   "area": "Space geometry",
+   "prereqs": [
+    "dot-product"
+   ],
+   "relation": "$\\operatorname{proj}_{\\mathbf u}\\mathbf v=\\frac{\\mathbf v\\cdot\\mathbf u}{\\mathbf u\\cdot\\mathbf u}\\mathbf u$",
+   "explain": "A projection is the shadow of one vector on the line of another.",
+   "trap": "Dividing by the length instead of the length squared.",
+   "official": true
+  },
+  {
+   "id": "cross-product",
+   "lesson": 1,
+   "section": "13.4",
+   "name": "Cross product, area and torque",
+   "area": "Space geometry",
+   "prereqs": [
+    "dot-product"
+   ],
+   "relation": "$\\lVert\\mathbf u\\times\\mathbf v\\rVert=\\lVert\\mathbf u\\rVert\\lVert\\mathbf v\\rVert\\sin\\theta$",
+   "explain": "The cross product is perpendicular to both vectors and its length is a parallelogram area.",
+   "trap": "The sign of the middle component, or reversing the order.",
+   "official": true
+  },
+  {
+   "id": "lines-space",
+   "lesson": 2,
+   "section": "13.5",
+   "name": "Lines in space",
+   "area": "Space geometry",
+   "prereqs": [
+    "vector-ops"
+   ],
+   "relation": "$\\mathbf r(t)=\\mathbf r_0+t\\mathbf v$",
+   "explain": "A line needs one point and one direction. Two lines may intersect, be parallel or be skew.",
+   "trap": "Using the same parameter for two different lines when looking for an intersection.",
+   "official": true
+  },
+  {
+   "id": "planes",
+   "lesson": 3,
+   "section": "13.5",
+   "name": "Planes and their normals",
+   "area": "Space geometry",
+   "prereqs": [
+    "cross-product"
+   ],
+   "relation": "$\\mathbf n\\cdot(\\mathbf r-\\mathbf r_0)=0$",
+   "explain": "A plane needs one point and one normal vector. The normal holds the coefficients.",
+   "trap": "Using a vector inside the plane as the normal.",
+   "official": true
+  },
+  {
+   "id": "line-plane-relations",
+   "lesson": 3,
+   "section": "13.5",
+   "name": "Intersections, angles and distances",
+   "area": "Space geometry",
+   "prereqs": [
+    "lines-space",
+    "planes"
+   ],
+   "relation": "$d=\\frac{|ax_0+by_0+cz_0-d_0|}{\\sqrt{a^2+b^2+c^2}}$",
+   "explain": "Translate the geometric relation into a condition on direction and normal vectors.",
+   "trap": "A line is parallel to a plane when its direction is perpendicular to the normal.",
+   "official": true
+  },
+  {
+   "id": "cylinders-traces",
+   "lesson": 3,
+   "section": "13.6",
+   "name": "Cylinders and traces",
+   "area": "Space geometry",
+   "prereqs": [
+    "pre-algebra"
+   ],
+   "relation": "",
+   "explain": "Fix one variable to see a slice. A missing variable means the surface extends along that axis.",
+   "trap": "Calling $x^2+y^2=4$ a circle when it lives in space.",
+   "official": true
+  },
+  {
+   "id": "quadrics",
+   "lesson": 4,
+   "section": "13.6",
+   "name": "Quadric surfaces",
+   "area": "Space geometry",
+   "prereqs": [
+    "cylinders-traces"
+   ],
+   "relation": "$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}-\\frac{z^2}{c^2}=1$",
+   "explain": "Signs and the right-hand side decide the type. Traces confirm it.",
+   "trap": "Mixing up one-sheet and two-sheet hyperboloids.",
+   "official": true
+  },
+  {
+   "id": "vector-functions",
+   "lesson": 5,
+   "section": "14.1",
+   "name": "Curves as vector functions",
+   "area": "Curves and motion",
+   "prereqs": [
+    "parametric-2d",
+    "lines-space"
+   ],
+   "relation": "$\\mathbf r(t)=\\langle x(t),y(t),z(t)\\rangle$",
+   "explain": "Each component is an ordinary function. Relations between the components reveal the surface holding the curve.",
+   "trap": "Ignoring the domain of one component.",
+   "official": true
+  },
+  {
+   "id": "vector-derivatives",
+   "lesson": 6,
+   "section": "14.2",
+   "name": "Derivatives and integrals of vector functions",
+   "area": "Curves and motion",
+   "prereqs": [
+    "vector-functions",
+    "pre-integration"
+   ],
+   "relation": "$\\frac{d}{dt}(\\mathbf u\\cdot\\mathbf v)=\\mathbf u'\\cdot\\mathbf v+\\mathbf u\\cdot\\mathbf v'$",
+   "explain": "Differentiate and integrate one component at a time. The derivative points along the tangent.",
+   "trap": "Swapping the order in the cross product rule.",
+   "official": true
+  },
+  {
+   "id": "motion",
+   "lesson": 6,
+   "section": "14.3",
+   "name": "Velocity, speed and acceleration",
+   "area": "Curves and motion",
+   "prereqs": [
+    "vector-derivatives"
+   ],
+   "relation": "$\\mathbf v=\\mathbf r',\\ \\mathbf a=\\mathbf v'$",
+   "explain": "Speed is the length of velocity. Constant speed makes acceleration perpendicular to velocity.",
+   "trap": "Confusing speed with velocity, or $\\lVert\\mathbf v\\rVert'$ with $\\lVert\\mathbf a\\rVert$.",
+   "official": true
+  },
+  {
+   "id": "projectiles",
+   "lesson": 7,
+   "section": "14.3",
+   "name": "Projectile motion and initial value problems",
+   "area": "Curves and motion",
+   "prereqs": [
+    "motion"
+   ],
+   "relation": "$\\mathbf r=\\mathbf r_0+\\mathbf v_0t+\\tfrac12\\mathbf at^2$",
+   "explain": "Integrate acceleration twice and fix each constant with an initial condition.",
+   "trap": "Applying the initial position to the velocity constant.",
+   "official": true
+  },
+  {
+   "id": "arc-length",
+   "lesson": 8,
+   "section": "14.4",
+   "name": "Arc length",
+   "area": "Curves and motion",
+   "prereqs": [
+    "motion"
+   ],
+   "relation": "$L=\\int_a^b\\lVert\\mathbf r'(t)\\rVert\\,dt$",
+   "explain": "Add up speed over time. Perfect squares under the root are usually planned.",
+   "trap": "Integrating the vector, not its length.",
+   "official": true
+  },
+  {
+   "id": "arc-parameter",
+   "lesson": 8,
+   "section": "14.4",
+   "name": "Arc length as a parameter",
+   "area": "Curves and motion",
+   "prereqs": [
+    "arc-length"
+   ],
+   "relation": "$s(t)=\\int_a^t\\lVert\\mathbf r'(u)\\rVert\\,du$",
+   "explain": "A curve is parametrised by arc length exactly when its speed is 1.",
+   "trap": "Assuming any constant speed is enough.",
+   "official": true
+  },
+  {
+   "id": "curvature",
+   "lesson": 8,
+   "section": "14.5",
+   "name": "Unit tangent and curvature",
+   "area": "Curves and motion",
+   "prereqs": [
+    "motion",
+    "cross-product"
+   ],
+   "relation": "$\\kappa=\\frac{\\lVert\\mathbf v\\times\\mathbf a\\rVert}{\\lVert\\mathbf v\\rVert^3}$",
+   "explain": "Curvature measures how fast the direction turns per unit of length. It ignores speed.",
+   "trap": "Using $\\lVert\\mathbf T'\\rVert$ without dividing by speed.",
+   "official": true
+  },
+  {
+   "id": "domains-levels",
+   "lesson": 9,
+   "section": "15.1",
+   "name": "Domains, graphs and level curves",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "cylinders-traces"
+   ],
+   "relation": "$f(x,y)=c$",
+   "explain": "A level curve collects all inputs with the same output. Close curves mean steep change.",
+   "trap": "Forgetting the strict inequality for a logarithm or a denominator.",
+   "official": true
+  },
+  {
+   "id": "level-surfaces",
+   "lesson": 9,
+   "section": "15.1",
+   "name": "Functions of three variables and level surfaces",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "domains-levels",
+    "quadrics"
+   ],
+   "relation": "$f(x,y,z)=c$",
+   "explain": "The level sets of a three-variable function are surfaces, often quadrics.",
+   "trap": "Confusing the graph of $f(x,y)$ with a level surface.",
+   "official": true
+  },
+  {
+   "id": "limits-2d",
+   "lesson": 10,
+   "section": "15.2",
+   "name": "Limits in two variables",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "domains-levels"
+   ],
+   "relation": "",
+   "explain": "A limit must agree along every path. Two different path limits prove it fails.",
+   "trap": "Checking only straight lines and declaring that the limit exists.",
+   "official": true
+  },
+  {
+   "id": "continuity-2d",
+   "lesson": 10,
+   "section": "15.2",
+   "name": "Continuity in two variables",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "limits-2d"
+   ],
+   "relation": "$\\lim_{(x,y)\\to(a,b)}f=f(a,b)$",
+   "explain": "A function is continuous when its limit equals its value. Compositions of continuous functions are continuous.",
+   "trap": "Assuming a formula can always be repaired at a bad point.",
+   "official": true
+  },
+  {
+   "id": "partials",
+   "lesson": 11,
+   "section": "15.3",
+   "name": "Partial derivatives",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "domains-levels"
+   ],
+   "relation": "$f_x=\\lim_{h\\to0}\\frac{f(x+h,y)-f(x,y)}h$",
+   "explain": "Hold the other variables fixed and differentiate as usual.",
+   "trap": "Treating a held variable as if it also changed.",
+   "official": true
+  },
+  {
+   "id": "higher-partials",
+   "lesson": 11,
+   "section": "15.3",
+   "name": "Higher partials and mixed derivatives",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "partials"
+   ],
+   "relation": "$f_{xy}=f_{yx}$ when continuous",
+   "explain": "Mixed partials agree for smooth functions, which can make one order much easier.",
+   "trap": "Reading $f_{xy}$ in the wrong order when continuity fails.",
+   "official": true
+  },
+  {
+   "id": "differentiability",
+   "lesson": 11,
+   "section": "15.3",
+   "name": "Differentiability",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "partials",
+    "continuity-2d"
+   ],
+   "relation": "",
+   "explain": "Continuous partials guarantee differentiability. Partials that merely exist do not.",
+   "trap": "Concluding continuity from the existence of partial derivatives.",
+   "official": true
+  },
+  {
+   "id": "chain-rule",
+   "lesson": 12,
+   "section": "15.4",
+   "name": "The chain rule",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "partials"
+   ],
+   "relation": "$\\frac{dz}{dt}=z_xx'+z_yy'$",
+   "explain": "Follow every path from the output to the variable and add the products.",
+   "trap": "Leaving out one branch of the tree.",
+   "official": true
+  },
+  {
+   "id": "implicit-diff",
+   "lesson": 12,
+   "section": "15.4",
+   "name": "Implicit differentiation",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "chain-rule"
+   ],
+   "relation": "$\\frac{dy}{dx}=-\\frac{F_x}{F_y}$",
+   "explain": "On a level set the function does not change, and this fixes the slope.",
+   "trap": "Losing the minus sign or inverting the fraction.",
+   "official": true
+  },
+  {
+   "id": "gradient",
+   "lesson": 13,
+   "section": "15.5",
+   "name": "The gradient",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "partials",
+    "dot-product"
+   ],
+   "relation": "$\\nabla f=\\langle f_x,f_y\\rangle$",
+   "explain": "The gradient points toward steepest increase and is perpendicular to level sets.",
+   "trap": "Thinking the gradient is tangent to the level curve.",
+   "official": true
+  },
+  {
+   "id": "directional",
+   "lesson": 13,
+   "section": "15.5",
+   "name": "Directional derivatives",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "gradient"
+   ],
+   "relation": "$D_{\\mathbf u}f=\\nabla f\\cdot\\mathbf u$",
+   "explain": "The rate of change in a direction is the component of the gradient along it.",
+   "trap": "Not normalising the direction.",
+   "official": true
+  },
+  {
+   "id": "tangent-planes",
+   "lesson": 14,
+   "section": "15.6",
+   "name": "Tangent planes and normal lines",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "gradient",
+    "planes"
+   ],
+   "relation": "$\\nabla F(P)\\cdot(\\mathbf r-P)=0$",
+   "explain": "For $F=c$ the gradient is the normal. For $z=f$ the normal is $\\langle f_x,f_y,-1\\rangle$.",
+   "trap": "Not evaluating the derivatives at the point.",
+   "official": true
+  },
+  {
+   "id": "linear-approx",
+   "lesson": 14,
+   "section": "15.6",
+   "name": "Linear approximation and differentials",
+   "area": "Partial derivatives",
+   "prereqs": [
+    "tangent-planes"
+   ],
+   "relation": "$f\\approx f(a,b)+f_x\\,\\Delta x+f_y\\,\\Delta y$",
+   "explain": "Near a point the tangent plane replaces the surface.",
+   "trap": "Evaluating the partials at the new point.",
+   "official": true
+  },
+  {
+   "id": "critical-points",
+   "lesson": 15,
+   "section": "15.7",
+   "name": "Critical points",
+   "area": "Optimization",
+   "prereqs": [
+    "gradient"
+   ],
+   "relation": "$\\nabla f=\\mathbf 0$",
+   "explain": "Local extrema occur only where the gradient vanishes or fails to exist.",
+   "trap": "Cancelling a variable factor and losing solutions.",
+   "official": true
+  },
+  {
+   "id": "second-derivative-test",
+   "lesson": 15,
+   "section": "15.7",
+   "name": "The second derivative test",
+   "area": "Optimization",
+   "prereqs": [
+    "critical-points",
+    "higher-partials"
+   ],
+   "relation": "$D=f_{xx}f_{yy}-f_{xy}^2$",
+   "explain": "$D>0$ gives an extremum and $f_{xx}$ gives its type; $D<0$ gives a saddle.",
+   "trap": "Drawing a conclusion when $D=0$.",
+   "official": true
+  },
+  {
+   "id": "absolute-extrema",
+   "lesson": 16,
+   "section": "15.7",
+   "name": "Absolute extrema on closed regions",
+   "area": "Optimization",
+   "prereqs": [
+    "critical-points"
+   ],
+   "relation": "",
+   "explain": "Compare interior critical points, boundary critical points and corners.",
+   "trap": "Keeping critical points that lie outside the region.",
+   "official": true
+  },
+  {
+   "id": "applied-optimization",
+   "lesson": 16,
+   "section": "15.7",
+   "name": "Applied optimization and closest points",
+   "area": "Optimization",
+   "prereqs": [
+    "critical-points"
+   ],
+   "relation": "",
+   "explain": "Reduce to two free variables with the constraint. Minimise squared distance, not distance.",
+   "trap": "Reporting the squared distance as the distance.",
+   "official": true
+  },
+  {
+   "id": "lagrange",
+   "lesson": 17,
+   "section": "15.8",
+   "name": "Lagrange multipliers",
+   "area": "Optimization",
+   "prereqs": [
+    "gradient",
+    "absolute-extrema"
+   ],
+   "relation": "$\\nabla f=\\lambda\\nabla g$",
+   "explain": "At a constrained extremum the level set of $f$ is tangent to the constraint.",
+   "trap": "Dividing by a variable that may be zero.",
+   "official": true
+  },
+  {
+   "id": "double-rect",
+   "lesson": 18,
+   "section": "16.1",
+   "name": "Double integrals over rectangles",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "pre-integration"
+   ],
+   "relation": "$\\iint_Rf\\,dA=\\int_a^b\\!\\int_c^df\\,dy\\,dx$",
+   "explain": "Integrate in either order over a rectangle and choose the easier one.",
+   "trap": "Splitting a product when the function does not separate.",
+   "official": true
+  },
+  {
+   "id": "average-value",
+   "lesson": 18,
+   "section": "16.1",
+   "name": "Average value",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-rect"
+   ],
+   "relation": "$\\bar f=\\frac1{\\text{area}}\\iint_Rf\\,dA$",
+   "explain": "The average is the integral divided by the size of the region.",
+   "trap": "Forgetting to divide.",
+   "official": true
+  },
+  {
+   "id": "double-general",
+   "lesson": 19,
+   "section": "16.2",
+   "name": "Double integrals over general regions",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-rect"
+   ],
+   "relation": "$\\int_a^b\\!\\int_{g(x)}^{h(x)}f\\,dy\\,dx$",
+   "explain": "The inner limits follow the curves and the outer limits are constants.",
+   "trap": "Placing variables in the outer limits.",
+   "official": true
+  },
+  {
+   "id": "order-reversal",
+   "lesson": 19,
+   "section": "16.2",
+   "name": "Reversing the order of integration",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-general"
+   ],
+   "relation": "",
+   "explain": "Sketch the region, then describe it with slices in the other direction.",
+   "trap": "Just swapping the limits without redrawing the region.",
+   "official": true
+  },
+  {
+   "id": "volume-between",
+   "lesson": 19,
+   "section": "16.2",
+   "name": "Volumes between surfaces",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-general"
+   ],
+   "relation": "$V=\\iint_R(\\text{top}-\\text{bottom})\\,dA$",
+   "explain": "Integrate the height over the shadow of the solid.",
+   "trap": "Choosing the wrong top surface.",
+   "official": true
+  },
+  {
+   "id": "polar-integrals",
+   "lesson": 20,
+   "section": "16.3",
+   "name": "Double integrals in polar coordinates",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-general",
+    "pre-trig"
+   ],
+   "relation": "$dA=r\\,dr\\,d\\theta$",
+   "explain": "Circular regions and $x^2+y^2$ call for polar coordinates.",
+   "trap": "Forgetting the extra $r$.",
+   "official": true
+  },
+  {
+   "id": "triple-integrals",
+   "lesson": 21,
+   "section": "16.4",
+   "name": "Triple integrals",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "double-general",
+    "quadrics"
+   ],
+   "relation": "$\\iiint_Df\\,dV$",
+   "explain": "Choose an inner variable, project the solid along it, then describe the shadow.",
+   "trap": "Using the projection of the wrong direction.",
+   "official": true
+  },
+  {
+   "id": "triple-order",
+   "lesson": 21,
+   "section": "16.4",
+   "name": "Changing the order in triple integrals",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "triple-integrals",
+    "order-reversal"
+   ],
+   "relation": "",
+   "explain": "All six orders describe the same solid. Translate the bounds into inequalities first.",
+   "trap": "Keeping an old bound that depends on a variable already integrated.",
+   "official": true
+  },
+  {
+   "id": "cylindrical",
+   "lesson": 22,
+   "section": "16.5",
+   "name": "Cylindrical coordinates",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "triple-integrals",
+    "polar-integrals"
+   ],
+   "relation": "$dV=r\\,dz\\,dr\\,d\\theta$",
+   "explain": "Use polar coordinates in the shadow and keep $z$.",
+   "trap": "Forgetting to convert the surfaces to $r$.",
+   "official": true
+  },
+  {
+   "id": "spherical",
+   "lesson": 23,
+   "section": "16.5",
+   "name": "Spherical coordinates",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "cylindrical"
+   ],
+   "relation": "$dV=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$",
+   "explain": "Cones and spheres become constant bounds.",
+   "trap": "Measuring $\\varphi$ from the $xy$-plane instead of the $z$-axis.",
+   "official": true
+  },
+  {
+   "id": "mass-center",
+   "lesson": 24,
+   "section": "16.6",
+   "name": "Mass and centre of mass",
+   "area": "Multiple integrals",
+   "prereqs": [
+    "triple-integrals",
+    "polar-integrals"
+   ],
+   "relation": "$\\bar x=\\frac1m\\iint_Rx\\rho\\,dA$",
+   "explain": "Weight each point by density. Symmetry can remove an integral.",
+   "trap": "Dividing the moment by area instead of mass.",
+   "official": true
+  },
+  {
+   "id": "vector-fields",
+   "lesson": 25,
+   "section": "17.1",
+   "name": "Vector fields and gradient fields",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "gradient"
+   ],
+   "relation": "$\\mathbf F=\\nabla\\varphi$",
+   "explain": "A field attaches a vector to each point. Test a few points to match a picture.",
+   "trap": "Judging a field by one point only.",
+   "official": true
+  },
+  {
+   "id": "scalar-line",
+   "lesson": 26,
+   "section": "17.2",
+   "name": "Scalar line integrals",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "arc-length"
+   ],
+   "relation": "$\\int_Cf\\,ds=\\int_a^bf(\\mathbf r)\\lVert\\mathbf r'\\rVert\\,dt$",
+   "explain": "Add up values along a curve weighted by length. Direction does not matter.",
+   "trap": "Leaving out the speed factor.",
+   "official": true
+  },
+  {
+   "id": "work-integrals",
+   "lesson": 27,
+   "section": "17.2",
+   "name": "Line integrals of vector fields and work",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "scalar-line",
+    "vector-fields"
+   ],
+   "relation": "$\\int_C\\mathbf F\\cdot d\\mathbf r=\\int_a^b\\mathbf F(\\mathbf r)\\cdot\\mathbf r'\\,dt$",
+   "explain": "Only the part of the field along the motion contributes. Reversing the path flips the sign.",
+   "trap": "Not substituting the curve into the field.",
+   "official": true
+  },
+  {
+   "id": "circulation-flux",
+   "lesson": 27,
+   "section": "17.2",
+   "name": "Circulation and flux across plane curves",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "work-integrals"
+   ],
+   "relation": "$\\int_C\\mathbf F\\cdot\\mathbf n\\,ds=\\int_Cf\\,dy-g\\,dx$",
+   "explain": "Circulation measures flow along a curve and flux measures flow across it.",
+   "trap": "Mixing up the two integrands.",
+   "official": true
+  },
+  {
+   "id": "conservative-test",
+   "lesson": 28,
+   "section": "17.3",
+   "name": "Testing for conservative fields",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "vector-fields",
+    "higher-partials"
+   ],
+   "relation": "$f_y=g_x$",
+   "explain": "On a domain without holes, equal cross partials mean conservative.",
+   "trap": "Ignoring a hole in the domain.",
+   "official": true
+  },
+  {
+   "id": "potentials",
+   "lesson": 28,
+   "section": "17.3",
+   "name": "Finding potential functions",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "conservative-test",
+    "pre-integration"
+   ],
+   "relation": "$\\nabla\\varphi=\\mathbf F$",
+   "explain": "Integrate one component, then recover the missing function of the other variables.",
+   "trap": "Adding all partial integrals and counting shared terms twice.",
+   "official": true
+  },
+  {
+   "id": "ftli",
+   "lesson": 28,
+   "section": "17.3",
+   "name": "Fundamental theorem for line integrals",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "potentials",
+    "work-integrals"
+   ],
+   "relation": "$\\int_C\\nabla\\varphi\\cdot d\\mathbf r=\\varphi(B)-\\varphi(A)$",
+   "explain": "For a conservative field only the endpoints matter.",
+   "trap": "Using it for a field that is not conservative.",
+   "official": true
+  },
+  {
+   "id": "greens-circulation",
+   "lesson": 29,
+   "section": "17.4",
+   "name": "Green's theorem, circulation form",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "double-general",
+    "work-integrals"
+   ],
+   "relation": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=\\iint_R(g_x-f_y)\\,dA$",
+   "explain": "Total rotation inside equals circulation around the boundary.",
+   "trap": "Using it with a clockwise curve and keeping the sign.",
+   "official": true
+  },
+  {
+   "id": "greens-flux",
+   "lesson": 29,
+   "section": "17.4",
+   "name": "Green's theorem, flux form and area",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "greens-circulation",
+    "circulation-flux"
+   ],
+   "relation": "$\\oint_C\\mathbf F\\cdot\\mathbf n\\,ds=\\iint_R(f_x+g_y)\\,dA$",
+   "explain": "Total expansion inside equals outward flux across the boundary.",
+   "trap": "Using the curl integrand for flux.",
+   "official": true
+  },
+  {
+   "id": "divergence",
+   "lesson": 30,
+   "section": "17.5",
+   "name": "Divergence",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "partials",
+    "vector-fields"
+   ],
+   "relation": "$\\nabla\\cdot\\mathbf F=f_x+g_y+h_z$",
+   "explain": "Divergence is a scalar measuring outflow per unit volume.",
+   "trap": "Writing it as a vector.",
+   "official": true
+  },
+  {
+   "id": "curl",
+   "lesson": 30,
+   "section": "17.5",
+   "name": "Curl",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "cross-product",
+    "vector-fields",
+    "partials"
+   ],
+   "relation": "$\\nabla\\times\\mathbf F$",
+   "explain": "Curl is a vector giving the axis and strength of local rotation.",
+   "trap": "The sign of the middle component.",
+   "official": true
+  },
+  {
+   "id": "curl-div-identities",
+   "lesson": 30,
+   "section": "17.5",
+   "name": "Identities of curl and divergence",
+   "area": "Vector fields and line integrals",
+   "prereqs": [
+    "divergence",
+    "curl",
+    "conservative-test"
+   ],
+   "relation": "$\\nabla\\times\\nabla\\varphi=\\mathbf 0,\\ \\nabla\\cdot(\\nabla\\times\\mathbf F)=0$",
+   "explain": "Zero curl implies conservative only on suitable domains. Nonzero divergence means a field is not a curl.",
+   "trap": "Mixing up which combinations are defined.",
+   "official": true
+  },
+  {
+   "id": "surface-param",
+   "lesson": 31,
+   "section": "17.6",
+   "name": "Parametrized surfaces",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "cylindrical",
+    "spherical",
+    "vector-functions"
+   ],
+   "relation": "$\\mathbf n=\\mathbf t_u\\times\\mathbf t_v$",
+   "explain": "Two parameters sweep a surface. The tangent vectors give the normal.",
+   "trap": "A parameter range that covers the surface twice.",
+   "official": true
+  },
+  {
+   "id": "surface-area",
+   "lesson": 31,
+   "section": "17.6",
+   "name": "Surface area",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "surface-param",
+    "double-general"
+   ],
+   "relation": "$dS=\\sqrt{1+z_x^2+z_y^2}\\,dA$",
+   "explain": "The stretching factor converts shadow area to surface area.",
+   "trap": "Forgetting the factor $r$ after switching to polar.",
+   "official": true
+  },
+  {
+   "id": "surface-scalar",
+   "lesson": 32,
+   "section": "17.6",
+   "name": "Surface integrals of scalar functions",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "surface-area"
+   ],
+   "relation": "$\\iint_Sf\\,dS=\\iint_Rf\\,\\lVert\\mathbf t_u\\times\\mathbf t_v\\rVert\\,dA$",
+   "explain": "Evaluate the function on the surface and weight by area.",
+   "trap": "Leaving $z$ in the integrand.",
+   "official": true
+  },
+  {
+   "id": "surface-flux",
+   "lesson": 33,
+   "section": "17.6",
+   "name": "Flux through oriented surfaces",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "surface-scalar",
+    "divergence"
+   ],
+   "relation": "$\\iint_S\\mathbf F\\cdot\\mathbf n\\,dS=\\iint_R(-fz_x-gz_y+h)\\,dA$",
+   "explain": "Flux measures flow through a surface in the chosen direction.",
+   "trap": "Using the upward normal when the downward one is required.",
+   "official": true
+  },
+  {
+   "id": "stokes",
+   "lesson": 34,
+   "section": "17.7",
+   "name": "Stokes' theorem",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "curl",
+    "surface-flux",
+    "greens-circulation"
+   ],
+   "relation": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$",
+   "explain": "Circulation around a boundary equals the flux of curl through any surface with that boundary.",
+   "trap": "Boundary direction that disagrees with the normal.",
+   "official": true
+  },
+  {
+   "id": "stokes-surface-choice",
+   "lesson": 35,
+   "section": "17.7",
+   "name": "Choosing the surface in Stokes' theorem",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "stokes"
+   ],
+   "relation": "$\\iint_{S_1}=\\iint_{S_2}$ for equal boundaries",
+   "explain": "Swap a hard surface for a flat disk with the same oriented boundary.",
+   "trap": "Swapping surfaces for a field that is not a curl.",
+   "official": true
+  },
+  {
+   "id": "divergence-theorem",
+   "lesson": 36,
+   "section": "17.8",
+   "name": "The divergence theorem",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "divergence",
+    "surface-flux",
+    "triple-integrals"
+   ],
+   "relation": "$\\iint_S\\mathbf F\\cdot\\mathbf n\\,dS=\\iiint_D\\nabla\\cdot\\mathbf F\\,dV$",
+   "explain": "Outward flux through a closed surface equals total divergence inside.",
+   "trap": "Applying it to a surface that is not closed.",
+   "official": true
+  },
+  {
+   "id": "divergence-open",
+   "lesson": 37,
+   "section": "17.8",
+   "name": "Closing surfaces, holes and singularities",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "divergence-theorem"
+   ],
+   "relation": "$\\iint_{\\text{open}}=\\iiint_D\\nabla\\cdot\\mathbf F\\,dV-\\iint_{\\text{cap}}$",
+   "explain": "Add a cap, use the theorem, subtract the cap. Cut out singular points.",
+   "trap": "Ignoring a singularity inside the region.",
+   "official": true
+  },
+  {
+   "id": "theorem-selection",
+   "lesson": 37,
+   "section": "17.3-17.8",
+   "name": "Choosing the right theorem",
+   "area": "Surfaces and big theorems",
+   "prereqs": [
+    "ftli",
+    "greens-circulation",
+    "stokes",
+    "divergence-theorem"
+   ],
+   "relation": "",
+   "explain": "Ask whether the object is a curve or a surface, whether it is closed, and what the field allows.",
+   "trap": "Picking a theorem by its look instead of its conditions.",
+   "official": true
+  }
+ ]
+}
